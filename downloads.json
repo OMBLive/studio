@@ -3,22 +3,22 @@
   "note": "Private alpha. Linux and Windows run the full app. macOS opens the window while capture lands.",
   "platforms": {
     "linux": {
-      "ready": false,
+      "ready": true,
       "label": "Linux",
       "file": "omb-studio-0.1.0-linux-x86_64.tar.gz",
-      "url": "",
-      "sha256": "",
-      "detail": "Archive for x86_64. Unpack and run omb-studio.",
-      "reason": "Linux build lands with the first public release."
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.1.0/omb-studio-0.1.0-linux-x86_64.tar.gz",
+      "sha256": "35fa087bc12bb8aa28ac94739b8647493e0a37110eb020415aaecb1d0c60da83",
+      "detail": "Archive for x86_64. Unpack and run omb-studio. AppImage is next.",
+      "reason": ""
     },
     "windows": {
-      "ready": false,
+      "ready": true,
       "label": "Windows",
       "file": "OMB-Studio-Setup-0.1.0-windows-x86_64.exe",
-      "url": "",
-      "sha256": "",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.1.0/OMB-Studio-Setup-0.1.0-windows-x86_64.exe",
+      "sha256": "46643d5a61a9fcf881a300466a36dec49372266d6f84d40c60e4d03683184a18",
       "detail": "Per-user installer. Windows may show a SmartScreen warning until Authenticode lands.",
-      "reason": "Windows installer is built on a Windows machine. Not uploaded yet."
+      "reason": ""
     },
     "macos": {
       "ready": false,
