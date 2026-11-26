@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OMB Studio - go live on OMB.live from your desktop</title>
+  <meta name="description" content="OMB Studio is the desktop app for going live on OMB.live. Build a vertical show, run chat and gifts in the same window, and go live with your OMB account.">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://omblive.github.io/studio/">
+  <link rel="icon" href="assets/omb-live-128.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OMB Studio">
+  <meta property="og:title" content="OMB Studio - go live on OMB.live from your desktop">
+  <meta property="og:description" content="Build a vertical show, run chat and gifts in the same window, and go live on OMB.live. What you see is what the room sees.">
+  <meta property="og:url" content="https://omblive.github.io/studio/">
+  <meta property="og:image" content="https://omblive.github.io/studio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OMB Studio - go live on OMB.live from your desktop">
+  <meta name="twitter:description" content="One window for your show, your chat, and your gifts. Built for OMB.live.">
+  <meta name="twitter:image" content="https://omblive.github.io/studio/assets/og.png">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="OMB Studio home">
+        <img src="assets/omb-live-128.png" width="34" height="34" alt="">
+        <span class="brand-text">
+          <strong>OMB Studio</strong>
+          <small>by OMB.live</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#show">The show</a>
+        <a href="#assistant">Assistant</a>
+        <a href="#gifts">Gifts</a>
+        <a href="#download">Download</a>
+        <a href="#status">Status</a>
+      </nav>
+      <a class="button button-small" href="#download">Get Studio</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> The desktop studio for OMB.live</p>
+        <h1>Go live on OMB<br class="desktop-break"> from one <span class="grad">window.</span></h1>
+        <p class="lede">
+          OMB Studio is the desktop app for creators on OMB.live. Build a
+          vertical show that looks designed for a phone. Keep chat, gifts,
+          goals and guest requests beside the picture. What you see on the
+          canvas is what the room sees.
+        </p>
+        <div class="cta-row">
+          <a class="button button-primary" href="#download">Download Studio</a>
+          <a class="button button-ghost" href="https://omb.live">Open OMB.live</a>
+        </div>
+        <ul class="meta-row" aria-label="At a glance">
+          <li>Linux and Windows today</li>
+          <li>Portrait by default</li>
+          <li>Console in the same window</li>
+          <li>Private alpha</li>
+        </ul>
+      </div>
+
+      <div class="container hero-shot-wrap">
+        <div class="window">
+          <div class="window-top" aria-hidden="true">
+            <span class="win-dot red"></span>
+            <span class="win-dot amber"></span>
+            <span class="win-dot green"></span>
+            <span class="win-title">OMB Studio - Friday night karaoke</span>
+          </div>
+          <picture>
+            <source srcset="assets/studio.webp" type="image/webp">
+            <img src="assets/studio.png" width="1742" height="890" alt="OMB Studio with the Karaoke scene, the live goal bar, chat, gifts and a guest request" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="float-card float-agent" aria-hidden="true">
+          <span class="float-icon">✦</span>
+          <span><strong>Assistant</strong> scene ready, goal set</span>
+        </div>
+        <div class="float-card float-live" aria-hidden="true">
+          <span class="live-dot"></span>
+          <span><strong>Same picture</strong> preview and live</span>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>VERTICAL SHOWS</span><i></i><span>CHAT IN THE WINDOW</span><i></i><span>GIFT GOALS</span><i></i><span>GUEST REQUESTS</span><i></i><span>ONE PICTURE</span><i></i><span>YOUR OMB ACCOUNT</span><i></i><span>LINUX + WINDOWS</span><i></i>
+          <span>VERTICAL SHOWS</span><i></i><span>CHAT IN THE WINDOW</span><i></i><span>GIFT GOALS</span><i></i><span>GUEST REQUESTS</span><i></i><span>ONE PICTURE</span><i></i><span>YOUR OMB ACCOUNT</span><i></i><span>LINUX + WINDOWS</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What you do with it</p>
+          <h2>Three things, every live.</h2>
+        </div>
+        <div class="grid feature-grid do-grid">
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M7 18.5h10"/></svg>
+            </span>
+            <h3>Set the show</h3>
+            <p>Start from karaoke, game night, a break card, or an empty scene. Add your camera, lyrics, music and alerts. Move them until the frame feels right.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5.5h16v10H9l-5 4v-14Z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+            </span>
+            <h3>Stay with the room</h3>
+            <p>Read chat, gifts, goals and guest requests beside the canvas. No second window, no browser tab, no pasting a stream key.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2.2"/><path d="M10 9.2v5.6l4.4-2.8-4.4-2.8Z"/></svg>
+            </span>
+            <h3>Go live on OMB</h3>
+            <p>Sign in with your OMB account. The app fetches the stream for you. Going live is your decision, every time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="show">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The show</p>
+          <h2>A studio that fits a phone screen.</h2>
+          <p class="section-lede">Portrait templates that look composed. Chat and gifts next to the picture. The preview and the live use the same pixels.</p>
+        </div>
+        <div class="grid feature-grid">
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M7 18.5h10"/></svg>
+            </span>
+            <h3>Vertical by default</h3>
+            <p>Karaoke, game night, short break and a clean empty scene. Shows built for a phone, not cropped from a landscape feed.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5.5h16v10H9l-5 4v-14Z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+            </span>
+            <h3>The console is inside</h3>
+            <p>Chat, gifts, goals, viewer counts, guest requests and moderation sit in the same window as the picture.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2.2"/><path d="M10 9.2v5.6l4.4-2.8-4.4-2.8Z"/></svg>
+            </span>
+            <h3>What you see is what they see</h3>
+            <p>The scene is painted once and that picture goes to the room. What you tune is what viewers get.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8.5h16v11H4z"/><path d="M4 8.5 8 4h8l4 4.5M12 12v4.5M9.8 14.3h4.4"/></svg>
+            </span>
+            <h3>Every scene keeps its own setup</h3>
+            <p>Switch shows without rebuilding the source list. Change one scene and the others stay as you left them.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6.5 12 3l8 3.5-8 3.5-8-3.5Z"/><path d="m4 12 8 3.5 8-3.5M4 17.5 12 21l8-3.5"/></svg>
+            </span>
+            <h3>Scenes for the whole night</h3>
+            <p>Open on karaoke, cut to a game, hold on a break card, or start from nothing and build only what the moment needs.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l2.2-6 3.4 12L15 12h6"/></svg>
+            </span>
+            <h3>Steady under pressure</h3>
+            <p>When the machine is busy, the app keeps the picture moving. A smooth show beats a fancy effect that stutters.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="banner card">
+          <div class="banner-copy">
+            <p class="eyebrow">Scene templates</p>
+            <h2>Start from a look. Keep every control.</h2>
+            <p>Four working templates, including a genuinely empty scene. Every template is editable, and every scene keeps its own sources.</p>
+          </div>
+          <picture class="banner-shot">
+            <source srcset="assets/templates.webp" type="image/webp">
+            <img src="assets/templates.png" width="1859" height="851" alt="The New scene picker with Karaoke, Game night, Short break and Empty scene" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="assistant">
+      <div class="container split agent-split">
+        <div class="agent-copy">
+          <p class="eyebrow"><span class="live-dot"></span> Your assistant</p>
+          <h2>Hand off the busywork.<br><span class="grad">Keep the final say.</span></h2>
+          <p>
+            An assistant on this computer can build a scene, set a gift goal,
+            answer a guest request, and help with chat while you stay on air.
+            The connection stays on your machine.
+          </p>
+          <p>
+            Going live waits for your confirmation. Anything that changes what
+            viewers see stays visible to you.
+          </p>
+          <div class="pill-row">
+            <span class="pill">scenes</span>
+            <span class="pill">sources</span>
+            <span class="pill">goals</span>
+            <span class="pill">chat</span>
+            <span class="pill">guests</span>
+            <span class="pill">moderation</span>
+            <span class="pill">DMs</span>
+            <span class="pill">mic</span>
+          </div>
+        </div>
+
+        <div class="terminal" role="figure" aria-label="An assistant building a scene and a goal">
+          <div class="terminal-top">
+            <span class="win-dot red"></span><span class="win-dot amber"></span><span class="win-dot green"></span>
+            <span class="terminal-title">omb-studio · local assistant</span>
+            <button class="copy" type="button" data-copy='claude mcp add --transport http omb-studio http://127.0.0.1:4789/mcp --header "Authorization: Bearer &lt;token&gt;"'>Copy command</button>
+          </div>
+          <pre><code><span class="t-comment"># connect once. The token stays on this computer.</span>
+<span class="t-prompt">$</span> claude mcp add --transport http omb-studio \
+    http://127.0.0.1:4789/mcp \
+    --header <span class="t-str">"Authorization: Bearer …"</span>
+
+<span class="t-ok">✓</span> connected <span class="t-dim">on this computer</span>
+
+<span class="t-user">you</span>  build a karaoke scene with a three-gift goal
+<span class="t-agent">omb</span>  <span class="t-ok">✓</span> scene <span class="t-str">"Karaoke"</span> added, 6 sources
+<span class="t-agent">omb</span>  <span class="t-ok">✓</span> goal set: Rose ×25, Heart ×10, Lipstick ×100
+
+<span class="t-user">you</span>  go live
+<span class="t-agent">omb</span>  <span class="t-warn">!</span> this changes what viewers see
+<span class="t-agent">omb</span>  waiting for your confirmation</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gifts">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Gifts that feel like a show</p>
+          <h2>Goals the room can follow.</h2>
+          <p class="section-lede">One gift at a time on the picture, a gold reached state when a target lands, then a countdown to the next round. Every gift also shows up in your Gifts feed.</p>
+        </div>
+
+        <div class="gift-layout">
+          <div class="phones">
+            <div class="phone">
+              <picture>
+                <source srcset="assets/program.webp" type="image/webp">
+                <img src="assets/program.png" width="720" height="1280" alt="The OMB Studio program canvas with lyrics and a gift goal slide" loading="lazy">
+              </picture>
+              <div class="live-room" aria-hidden="true">
+                <div class="room-top">
+                  <span class="live-pill"><span class="live-dot"></span> LIVE</span>
+                  <span class="room-viewers">1.2k watching</span>
+                </div>
+                <div class="room-gift">aiko sent <strong>Rose ×5</strong> <span>+250</span></div>
+                <div class="room-comments">
+                  <p><span class="avatar a1">L</span><strong>luna</strong> the vertical layout looks designed</p>
+                  <p><span class="avatar a2">S</span><strong>sam</strong> that high note!!</p>
+                  <p><span class="avatar a3">K</span><strong>kiki</strong> first time catching you live</p>
+                </div>
+                <div class="room-composer">
+                  <span>Say something…</span>
+                  <span class="room-actions">♡ ◎</span>
+                </div>
+              </div>
+            </div>
+            <div class="phone phone-back">
+              <picture>
+                <source srcset="assets/goal-done.webp" type="image/webp">
+                <img src="assets/goal-done.png" width="720" height="810" alt="A reached gift goal with confetti, thank you and a new round countdown" loading="lazy">
+              </picture>
+            </div>
+          </div>
+
+          <div class="gift-copy">
+            <div class="gift-item">
+              <h3>One gift, one slide</h3>
+              <p>Icon, name, count and its own bar. A few seconds, then a slide into the next gift. Dots show where the room is.</p>
+            </div>
+            <div class="gift-item">
+              <h3>Reached turns gold</h3>
+              <p>A completed gift jumps forward with a check and a gold bar. When every gift is in, the room gets confetti, a thank you and a countdown to the next round.</p>
+            </div>
+            <div class="gift-item">
+              <h3>Readable in the room</h3>
+              <p>The goal sits above the comment sheet. The bottom of the frame stays clear for comments, so nothing covers the chat on a phone.</p>
+            </div>
+            <div class="gift-item">
+              <h3>Your feed stays in sync</h3>
+              <p>Every gift also raises an alert on the picture and lands in the streamer's Gifts tab, so you can thank people without leaving the show.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Private by default</p>
+          <h2>Your keys stay on your machine.</h2>
+          <p class="section-lede">A stream key is a password. OMB Studio treats it that way.</p>
+        </div>
+        <ul class="check-list">
+          <li><strong>Keys in the system keychain.</strong> Stream keys and sign-in tokens stay in the OS keychain. They are never saved in a scene or a log.</li>
+          <li><strong>No telemetry by default.</strong> The app does not phone home. Optional diagnostics are something you turn on.</li>
+          <li><strong>Your project is local.</strong> Scenes, sources and text live in a file on your computer that you own.</li>
+          <li><strong>Assistant stays on this computer.</strong> The connection is local. The token is only for your user account.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="status">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Status</p>
+          <h2>Private alpha. Honest about what works.</h2>
+          <p class="section-lede">Linux and Windows run the full app today. macOS opens the window. Camera, screen and microphone capture on Mac are still coming.</p>
+        </div>
+        <div class="grid roadmap-grid">
+          <article class="card roadmap-card">
+            <span class="status status-today">Today</span>
+            <h3>On your machine</h3>
+            <ul>
+              <li>Scenes, sources and text</li>
+              <li>Vertical live and local recording</li>
+              <li>Camera, screen and microphone on Linux and Windows</li>
+              <li>Chat, gifts, goals, DMs and moderation</li>
+              <li>Guest requests on Linux and Windows</li>
+              <li>Local assistant tools</li>
+            </ul>
+          </article>
+          <article class="card roadmap-card">
+            <span class="status status-next">Next</span>
+            <h3>Closing the loop</h3>
+            <ul>
+              <li>Mac camera, screen and microphone</li>
+              <li>Signed installers for every platform</li>
+              <li>Clip library and publish</li>
+              <li>Scene rename, duplicate and delete</li>
+            </ul>
+          </article>
+          <article class="card roadmap-card">
+            <span class="status status-later">Later</span>
+            <h3>More of the show</h3>
+            <ul>
+              <li>Background looks and effects</li>
+              <li>Desktop and music routing</li>
+              <li>Panels and room games</li>
+              <li>Scenes built from a prompt</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="final card">
+          <div class="final-glow" aria-hidden="true"></div>
+          <img src="assets/omb-live-128.png" width="64" height="64" alt="" class="final-logo">
+          <p class="eyebrow">Download</p>
+          <h2>Get OMB Studio.</h2>
+          <p class="final-copy">
+            Private alpha. Install the build for your computer, sign in with
+            your OMB account, and set your first scene. Each file is checked
+            with a SHA-256 sum on the release page.
+          </p>
+          <div class="download-grid" id="download-grid" aria-live="polite">
+            <a class="download-card is-loading" data-platform="linux" href="#" aria-disabled="true">
+              <strong>Linux</strong>
+              <span class="download-meta">Checking…</span>
+            </a>
+            <a class="download-card is-loading" data-platform="windows" href="#" aria-disabled="true">
+              <strong>Windows</strong>
+              <span class="download-meta">Checking…</span>
+            </a>
+            <a class="download-card is-loading" data-platform="macos" href="#" aria-disabled="true">
+              <strong>macOS</strong>
+              <span class="download-meta">Checking…</span>
+            </a>
+          </div>
+          <p class="platforms" id="download-note">Linux and Windows full app · macOS window today · capture path next</p>
+          <div class="cta-row center">
+            <a class="button button-ghost" href="https://omb.live">Open OMB.live</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/omb-live-128.png" width="30" height="30" alt="">
+          <span class="brand-text"><strong>OMB Studio</strong><small>by OMB.live</small></span>
+        </a>
+        <p>One window for the show and the room.</p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="https://omb.live">OMB.live</a>
+        <a href="#show">The show</a>
+        <a href="#assistant">Assistant</a>
+        <a href="#download">Download</a>
+      </div>
+      <div>
+        <h3>On this page</h3>
+        <a href="#gifts">Gift goals</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#status">Status</a>
+        <a href="#top">Back to top</a>
+      </div>
+      <div>
+        <h3>Room</h3>
+        <a href="https://omb.live">Join OMB.live</a>
+        <a href="https://omb.live">Creator home</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> OMB Live. The OMB Live flame is a trademark.</span>
+      <span class="footer-motto">Marketing stills use a fictional, AI-generated creator.</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
