@@ -1,6 +1,6 @@
 {
   "version": "0.1.2",
-  "note": "Public alpha. Linux AppImage and Windows portable zip. macOS opens the window while capture lands.",
+  "note": "Public alpha. Linux AppImage and Windows installer. macOS opens the window while capture lands.",
   "platforms": {
     "linux": {
       "ready": true,
@@ -14,10 +14,10 @@
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "omb-studio-0.1.2-windows-x86_64.zip",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.1.2/omb-studio-0.1.2-windows-x86_64.zip",
-      "sha256": "01a3f360945f786447d0224fb27d8a0fdcba670748d0330db9d91f580d83da54",
-      "detail": "Portable zip. Unzip and run. Windows may show a SmartScreen warning until Authenticode lands.",
+      "file": "OMB-Studio-Setup-0.1.2-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.1.2/OMB-Studio-Setup-0.1.2-windows-x86_64.exe",
+      "sha256": "fd25a90bfae10c54fc19982d3099c701656c4cf98bc38817e4813ec1653b0722",
+      "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
     "macos": {
