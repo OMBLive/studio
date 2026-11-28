@@ -1,22 +1,22 @@
 {
-  "version": "0.2.1",
-  "note": "Public alpha. Signed automatic updates on Linux and Windows. macOS opens the window while capture lands.",
+  "version": "0.3.0",
+  "note": "Public alpha. Chat replies and Low Power options that keep the console on screen. Linux and Windows.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.2.1-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.1/omb-studio-0.2.1-linux-x86_64.AppImage",
-      "sha256": "41323e517841ceddebc762ebbdb3a15c2b1be6dc87edb0846853bcba45421664",
+      "file": "omb-studio-0.3.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.3.0/omb-studio-0.3.0-linux-x86_64.AppImage",
+      "sha256": "35f8cc5741e5d9cb06ef05b1c8fbfed26a1f141de4699550e1ea07e2915c27a3",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.2.1-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.1/OMB-Studio-Setup-0.2.1-windows-x86_64.exe",
-      "sha256": "b95c18cbc5a1626c8d6f96b17a9223b9366da8dae1152ccb57aff227b658a756",
+      "file": "OMB-Studio-Setup-0.3.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.3.0/OMB-Studio-Setup-0.3.0-windows-x86_64.exe",
+      "sha256": "dbd50d38e3bbe159db13c975350408041d336f8fab48aac2509eb3abc11605bd",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
