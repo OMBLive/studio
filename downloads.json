@@ -1,22 +1,22 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "note": "Public alpha. Signed automatic updates on Linux and Windows. macOS opens the window while capture lands.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.2.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.0/omb-studio-0.2.0-linux-x86_64.AppImage",
-      "sha256": "1979ea49f28977e8a44a41547bc18d5b9fb9d91913031a4089c5cdc2ed8e0827",
+      "file": "omb-studio-0.2.1-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.1/omb-studio-0.2.1-linux-x86_64.AppImage",
+      "sha256": "41323e517841ceddebc762ebbdb3a15c2b1be6dc87edb0846853bcba45421664",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.2.0-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.0/OMB-Studio-Setup-0.2.0-windows-x86_64.exe",
-      "sha256": "9a0ebb344f14c6004fb8cc7638ad1a14316aa44bda63280551e0935bcd4ed4a6",
+      "file": "OMB-Studio-Setup-0.2.1-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.2.1/OMB-Studio-Setup-0.2.1-windows-x86_64.exe",
+      "sha256": "b95c18cbc5a1626c8d6f96b17a9223b9366da8dae1152ccb57aff227b658a756",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
