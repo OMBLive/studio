@@ -1,13 +1,13 @@
 {
-  "version": "0.3.0",
-  "note": "Public alpha. Chat replies and Low Power options that keep the console on screen. Linux and Windows.",
+  "version": "0.4.0",
+  "note": "Public alpha. Linux updates in place from the top bar. The Windows 0.4.0 build is not in this release.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.3.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.3.0/omb-studio-0.3.0-linux-x86_64.AppImage",
-      "sha256": "35f8cc5741e5d9cb06ef05b1c8fbfed26a1f141de4699550e1ea07e2915c27a3",
+      "file": "omb-studio-0.4.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.4.0/omb-studio-0.4.0-linux-x86_64.AppImage",
+      "sha256": "3e0204021af7df21d9f967abea3ca2bb0dd317f5d74dc3c94965b5add1e83146",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
@@ -17,7 +17,7 @@
       "file": "OMB-Studio-Setup-0.3.0-windows-x86_64.exe",
       "url": "https://github.com/OMBLive/studio/releases/download/v0.3.0/OMB-Studio-Setup-0.3.0-windows-x86_64.exe",
       "sha256": "dbd50d38e3bbe159db13c975350408041d336f8fab48aac2509eb3abc11605bd",
-      "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
+      "detail": "0.3.0 installer. The 0.4.0 Windows build is not in this release.",
       "reason": ""
     },
     "macos": {
