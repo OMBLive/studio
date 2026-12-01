@@ -1,22 +1,22 @@
 {
-  "version": "0.5.2",
-  "note": "Public alpha. Start live no longer closes the app, and the meters and Audio spectrum work.",
+  "version": "0.5.3",
+  "note": "Public alpha. The host hears plugin sounds, and the Game wheel spins on gifts.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.5.2-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.2/omb-studio-0.5.2-linux-x86_64.AppImage",
-      "sha256": "504aa51b9f5d02a61cf85bcb180eb56f394994fe82cb89bb7e00614ff58cef73",
+      "file": "omb-studio-0.5.3-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.AppImage",
+      "sha256": "59f717d1db602ba777bad7d4fcd1890447ef25e76d0a02548265cae3511fe974",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.5.2-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.2/OMB-Studio-Setup-0.5.2-windows-x86_64.exe",
-      "sha256": "a5203d5560ca51f0b89983b691695737e354f6df1e9693459c66480019c7d315",
+      "file": "OMB-Studio-Setup-0.5.3-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/OMB-Studio-Setup-0.5.3-windows-x86_64.exe",
+      "sha256": "656861250befdc150238dd2aaedb7dbf7416faa06c722a765c2c832efd2d56c0",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
