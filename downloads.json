@@ -1,22 +1,22 @@
 {
-  "version": "0.4.1",
-  "note": "Public alpha. One-click updates on Linux and Windows, with signed installers for both.",
+  "version": "0.5.0",
+  "note": "Public alpha. Media plugins, the Game wheel, and a signed plugin catalog with the Gift counter and Audio spectrum.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.4.1-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.4.1/omb-studio-0.4.1-linux-x86_64.AppImage",
-      "sha256": "733dbb1fc53db8a0b7606e3cf0c0fedae9198466af763476e2cac21d69e16881",
+      "file": "omb-studio-0.5.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.0/omb-studio-0.5.0-linux-x86_64.AppImage",
+      "sha256": "0befd8c6fea13a892297533b962f4083782e95439e8f282258f50b0e20da9a3a",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.4.1-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.4.1/OMB-Studio-Setup-0.4.1-windows-x86_64.exe",
-      "sha256": "71377a5eadeb99b2922b0e6fb7e13c233db980bbd89a1916f9706de0c1d62a44",
+      "file": "OMB-Studio-Setup-0.5.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.0/OMB-Studio-Setup-0.5.0-windows-x86_64.exe",
+      "sha256": "ee0681a0211d4a587137579f157f88503bc5b3b9442574ab524f97b55ba84c7f",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
