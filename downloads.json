@@ -1,22 +1,22 @@
 {
-  "version": "0.5.3",
-  "note": "Public alpha. The host hears plugin sounds, and the Game wheel spins on gifts.",
+  "version": "0.6.0",
+  "note": "Public alpha. Media from a URL and a live text box.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.5.3-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.AppImage",
-      "sha256": "59f717d1db602ba777bad7d4fcd1890447ef25e76d0a02548265cae3511fe974",
+      "file": "omb-studio-0.6.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.AppImage",
+      "sha256": "ff32dec09b4e31cbbd2f4f60d85b356093fab7f5e087f692b26a69cbec0fd4d1",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.5.3-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/OMB-Studio-Setup-0.5.3-windows-x86_64.exe",
-      "sha256": "656861250befdc150238dd2aaedb7dbf7416faa06c722a765c2c832efd2d56c0",
+      "file": "OMB-Studio-Setup-0.6.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/OMB-Studio-Setup-0.6.0-windows-x86_64.exe",
+      "sha256": "2cbbaa78934c8c96cf1bb176c5a7c0f711dd004b87755b178643d7ae4b0fd734",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },

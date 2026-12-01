@@ -1,30 +1,30 @@
 {
   "channel": "stable",
-  "notes_url": "https://github.com/OMBLive/studio/releases/tag/v0.5.3",
+  "notes_url": "https://github.com/OMBLive/studio/releases/tag/v0.6.0",
   "platforms": {
     "linux-x86_64": {
       "kind": "appimage",
-      "sha256": "59f717d1db602ba777bad7d4fcd1890447ef25e76d0a02548265cae3511fe974",
-      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.AppImage.minisig",
-      "size": 130103800,
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.AppImage"
+      "sha256": "ff32dec09b4e31cbbd2f4f60d85b356093fab7f5e087f692b26a69cbec0fd4d1",
+      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.AppImage.minisig",
+      "size": 130128376,
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.AppImage"
     },
     "linux-x86_64-standalone": {
       "kind": "tar-gz",
-      "sha256": "47a27d44d5e5c197b9b29bac72fb1ab0323154e1388367c8462c2339541001ba",
-      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.tar.gz.minisig",
-      "size": 43668184,
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/omb-studio-0.5.3-linux-x86_64.tar.gz"
+      "sha256": "e1f39e2a1bef48a3440ecc665329ce0db8caf85775b59f7bdc38234f35f16c18",
+      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.tar.gz.minisig",
+      "size": 43711703,
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.tar.gz"
     },
     "windows-x86_64": {
       "kind": "inno-installer",
-      "sha256": "656861250befdc150238dd2aaedb7dbf7416faa06c722a765c2c832efd2d56c0",
-      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/OMB-Studio-Setup-0.5.3-windows-x86_64.exe.minisig",
-      "size": 43781506,
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.5.3/OMB-Studio-Setup-0.5.3-windows-x86_64.exe"
+      "sha256": "2cbbaa78934c8c96cf1bb176c5a7c0f711dd004b87755b178643d7ae4b0fd734",
+      "signature_url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/OMB-Studio-Setup-0.6.0-windows-x86_64.exe.minisig",
+      "size": 43744117,
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/OMB-Studio-Setup-0.6.0-windows-x86_64.exe"
     }
   },
-  "published_at": "2026-12-01T17:18:27Z",
+  "published_at": "2026-12-01T23:26:13Z",
   "schema": 1,
-  "version": "0.5.3"
+  "version": "0.6.0"
 }
