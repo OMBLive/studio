@@ -1,0 +1,118 @@
+{
+  "schema": 2,
+  "updated": "2026-11-30T19:15:00Z",
+  "plugins": [
+    {
+      "id": "omblive.game-wheel",
+      "name": "Game wheel",
+      "version": "1.0.0",
+      "kind": "media",
+      "api": 1,
+      "min_studio": "0.5.0",
+      "description": "Spin a wheel to pick a winner. Add your own options, then press Spin or F6.",
+      "author": "OMB Live",
+      "license": "MIT",
+      "category": "Game",
+      "featured": true,
+      "icon": "icons/omblive.game-wheel.png",
+      "screenshots": [
+        "shots/game-wheel.webp"
+      ],
+      "url": "packages/omblive.game-wheel-1.0.0.ombplugin",
+      "sha256": "d35c78740271c86b54160e9ac172d67dc4badcdee6e0ee4d9074198f7373e3a2",
+      "size": 436485,
+      "permissions": {
+        "events": [
+          "chat",
+          "gift"
+        ],
+        "data": [],
+        "audio": [
+          "play"
+        ],
+        "omb": [],
+        "network": [],
+        "store": false
+      },
+      "actions": [
+        {
+          "key": "spin",
+          "label": "Spin",
+          "shortcut": "F6",
+          "help": "Spin the wheel and pick a winner."
+        },
+        {
+          "key": "reset",
+          "label": "Clear result",
+          "shortcut": "",
+          "help": "Clear the winner and start fresh."
+        }
+      ]
+    },
+    {
+      "id": "omblive.gift-counter",
+      "name": "Gift counter",
+      "version": "1.0.0",
+      "kind": "media",
+      "api": 1,
+      "min_studio": "0.5.0",
+      "description": "Count gifts in a corner of the program. Reset from the source panel.",
+      "author": "OMB Live",
+      "license": "MIT",
+      "category": "Chat",
+      "featured": false,
+      "icon": "icons/omblive.gift-counter.png",
+      "screenshots": [],
+      "url": "packages/omblive.gift-counter-1.0.0.ombplugin",
+      "sha256": "9f3ffc5cc293c285145320af6ba5d63a744ade140076009167af62b907e70ea9",
+      "size": 183814,
+      "permissions": {
+        "events": [
+          "gift"
+        ],
+        "data": [],
+        "audio": [],
+        "omb": [],
+        "network": [],
+        "store": false
+      },
+      "actions": [
+        {
+          "key": "reset",
+          "label": "Reset count",
+          "shortcut": "",
+          "help": "Set the counter back to zero."
+        }
+      ]
+    },
+    {
+      "id": "omblive.audio-spectrum",
+      "name": "Audio spectrum",
+      "version": "1.0.0",
+      "kind": "media",
+      "api": 1,
+      "min_studio": "0.5.0",
+      "description": "A live mic or desktop spectrum for the corner of the program.",
+      "author": "OMB Live",
+      "license": "MIT",
+      "category": "Music",
+      "featured": false,
+      "icon": "icons/omblive.audio-spectrum.png",
+      "screenshots": [],
+      "url": "packages/omblive.audio-spectrum-1.0.0.ombplugin",
+      "sha256": "f27a0c1848626d7035892ec0c2aafae73ac3e35091c709a21bc847b78326d730",
+      "size": 192759,
+      "permissions": {
+        "events": [],
+        "data": [
+          "audio"
+        ],
+        "audio": [],
+        "omb": [],
+        "network": [],
+        "store": false
+      },
+      "actions": []
+    }
+  ]
+}

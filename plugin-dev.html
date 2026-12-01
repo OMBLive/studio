@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build an OMB Studio plugin - the developer page</title>
+  <meta name="description" content="Build a live media plugin for OMB Studio. A manifest, one JavaScript file and your art. Sandboxed, no build step, no native code.">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://omblive.github.io/studio/plugin-dev.html">
+  <link rel="icon" href="assets/omb-live-128.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OMB Studio">
+  <meta property="og:title" content="Build an OMB Studio plugin">
+  <meta property="og:description" content="A manifest, one JavaScript file and your art. Sandboxed, no build step.">
+  <meta property="og:url" content="https://omblive.github.io/studio/plugin-dev.html">
+  <meta property="og:image" content="https://omblive.github.io/studio/assets/og.png">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="OMB Studio home">
+        <img src="assets/omb-live-128.png" width="34" height="34" alt="">
+        <span class="brand-text">
+          <strong>OMB Studio</strong>
+          <small>by OMB.live</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html#show">The show</a>
+        <a href="index.html#assistant">Assistant</a>
+        <a href="plugins.html">Plugins</a>
+        <a href="plugin-dev.html" aria-current="page">Build one</a>
+        <a href="index.html#download">Download</a>
+      </nav>
+      <a class="button button-small" href="index.html#download">Get Studio</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> Plugin developer page</p>
+        <h1>Build a plugin<br class="desktop-break"> in an <span class="grad">afternoon.</span></h1>
+        <p class="lede">
+          A plugin is a folder with a manifest, one JavaScript file and your art.
+          Studio runs it in a sandbox and draws it into the same scene pass as
+          the camera. No native code. No Node. No build step.
+        </p>
+        <div class="cta-row">
+          <a class="button button-primary" href="plugins/omb-plugin-dev.zip" download>Download the dev kit</a>
+          <a class="button button-ghost" href="plugins.html#catalog">See the catalog</a>
+        </div>
+        <ul class="meta-row" aria-label="At a glance">
+          <li>JavaScript, no build step</li>
+          <li>720 x 720 design space</li>
+          <li>30 fps</li>
+          <li>No file, network or key access</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="quickstart">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Quick start</p>
+          <h2>Four files, one zip.</h2>
+          <p class="section-lede">Start from the counter template in the dev kit. Change the manifest and <code>main.js</code>, then load the folder for a fast loop.</p>
+        </div>
+
+        <pre class="code-block"><code>my-counter/
+  omb-plugin.json
+  main.js
+  assets/
+    icon.png
+
+# omb-plugin.json
+{
+  "schema": 1,
+  "api": 1,
+  "id": "yourname.gift-counter",
+  "name": "Gift counter",
+  "version": "1.0.0",
+  "kind": "media",
+  "entry": "main.js",
+  "design": { "width": 480, "height": 160 },
+  "permissions": {
+    "events": ["gift"],
+    "data": ["goal"]
+  },
+  "config": [
+    { "key": "label", "type": "text", "label": "Label", "default": "GIFTS" }
+  ]
+}
+
+# main.js
+omb.define({
+  setup() {
+    this.count = omb.state.count || 0;
+  },
+  actions: {
+    reset() {
+      this.count = 0;
+      omb.state.count = 0;
+      omb.commit();
+    }
+  },
+  draw(g) {
+    g.clear("transparent");
+    g.rect(0, 0, 480, 160, "#0a0a0c", 24);
+    g.text(omb.config.label, 24, 26, { size: 18, color: "#f59e0b" });
+    g.text(String(this.count), 24, 58, { size: 72, color: "#ffffff" });
+  }
+});
+
+omb.on("gift", function (gift) {
+  this.count += gift.combo || 1;
+  omb.state.count = this.count;
+  omb.commit();
+});</code></pre>
+
+        <div class="grid feature-grid do-grid" style="margin-top:24px">
+          <article class="card feature">
+            <h3>1. Load it</h3>
+            <p>Settings &gt; Plugins &gt; Load unpacked. Pick the folder. Studio validates the manifest and runs the script.</p>
+          </article>
+          <article class="card feature">
+            <h3>2. Add it</h3>
+            <p>Choose Add to scene. The plugin becomes a source you can move, resize and layer like any other source.</p>
+          </article>
+          <article class="card feature">
+            <h3>3. Ship it</h3>
+            <p>Zip the folder with <code>omb-plugin.json</code> at the root and rename it to <code>.ombplugin</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The API</p>
+          <h2>Draw, react, save.</h2>
+          <p class="section-lede">The plugin draws in its own design space. Studio scales it into the source rectangle, in the preview and in the encoded program.</p>
+        </div>
+
+        <h3>Drawing</h3>
+        <table class="api-table">
+          <thead><tr><th>Call</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>g.clear(color)</code></td><td>Fill the layer, or use <code>"transparent"</code> to keep the scene behind it.</td></tr>
+            <tr><td><code>g.rect(x, y, w, h, color, radius)</code></td><td>A filled rectangle with an optional corner radius.</td></tr>
+            <tr><td><code>g.circle(cx, cy, r, color)</code></td><td>A filled circle.</td></tr>
+            <tr><td><code>g.ring(cx, cy, r, width, color)</code></td><td>A stroked ring. Useful for a rim or a meter.</td></tr>
+            <tr><td><code>g.wedge(cx, cy, r, start, end, color)</code></td><td>A pie slice in radians. The wheel uses one per option.</td></tr>
+            <tr><td><code>g.polygon(points, color)</code></td><td>A filled polygon from <code>[[x, y], ...]</code>.</td></tr>
+            <tr><td><code>g.line(x1, y1, x2, y2, width, color)</code></td><td>A line segment.</td></tr>
+            <tr><td><code>g.text(text, x, y, options)</code></td><td>Text in the bundled Inter font. Options: <code>size</code>, <code>color</code>, <code>align</code>, <code>baseline</code>, <code>weight</code>, <code>rotation</code>.</td></tr>
+            <tr><td><code>g.image(name, x, y, w, h, options)</code></td><td>An image from <code>assets/</code>. Image painting is the next runtime pass; the wheel is fully procedural.</td></tr>
+            <tr><td><code>g.save()</code> / <code>g.restore()</code></td><td>Push and pop the transform and clip.</td></tr>
+            <tr><td><code>g.translate(x, y)</code> / <code>g.rotate(a)</code> / <code>g.scale(x, y)</code></td><td>Compose the current transform.</td></tr>
+            <tr><td><code>g.clipRect(x, y, w, h)</code></td><td>Intersect the clip with a rectangle.</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Host</h3>
+        <table class="api-table">
+          <thead><tr><th>Call</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>omb.define({ setup, update, draw, actions, onConfig })</code></td><td>The plugin object. <code>actions</code> is a map of functions the host can call.</td></tr>
+            <tr><td><code>omb.on("chat", fn)</code> / <code>omb.on("gift", fn)</code></td><td>Events. Chat gives <code>{ sender, text }</code>, gift gives <code>{ sender, gift, coins, combo }</code>.</td></tr>
+            <tr><td><code>omb.config</code></td><td>The merged config values for this source.</td></tr>
+            <tr><td><code>omb.state</code> / <code>omb.commit()</code></td><td>A small object saved with the project. Call commit after a change.</td></tr>
+            <tr><td><code>omb.setStatus(text)</code></td><td>One line in the source panel. Not drawn on the program.</td></tr>
+            <tr><td><code>omb.random()</code> / <code>omb.now()</code></td><td>Host randomness and monotonic seconds.</td></tr>
+            <tr><td><code>omb.audio.mic</code> / <code>omb.audio.desktop</code></td><td>Last peak level from 0 to 1. <code>omb.audio.bands</code> is reserved for the spectrum pass.</td></tr>
+            <tr><td><code>omb.live</code> / <code>omb.recording</code></td><td>True while the encoder is running.</td></tr>
+            <tr><td><code>omb.sound.play(name, { gain })</code></td><td>Play a WAV from <code>assets/</code> in the program audio bus. Requires the audio permission.</td></tr>
+            <tr><td><code>omb.permissions.has(name)</code></td><td>Check a granted permission before using an optional feature.</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Config fields</h3>
+        <table class="api-table">
+          <thead><tr><th>Type</th><th>Control</th></tr></thead>
+          <tbody>
+            <tr><td><code>list</code></td><td>One value per line. The wheel uses this for its options.</td></tr>
+            <tr><td><code>text</code></td><td>A single line.</td></tr>
+            <tr><td><code>number</code></td><td>A drag value with optional <code>min</code> and <code>max</code>.</td></tr>
+            <tr><td><code>bool</code></td><td>A checkbox.</td></tr>
+            <tr><td><code>select</code></td><td>A choice from <code>options</code>.</td></tr>
+            <tr><td><code>color</code></td><td>A hex colour and a swatch.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="safety">
+      <div class="container split">
+        <div class="split-copy">
+          <p class="eyebrow">Safety and limits</p>
+          <h2>The sandbox is the product.</h2>
+          <p>A plugin runs on the host thread with no filesystem, network, process or OS functions. The only way out is the documented host surface. The install card lists the permissions before the first frame.</p>
+          <p>Budgets are deliberate: 1M engine instructions and about 8 ms per plugin per frame, 4,096 draw commands, 64 text runs, 256 image draws and 64 KB of saved state. A plugin that runs long is stopped and shows an error card instead of taking the stream down.</p>
+          <p>Network access, OMB creator actions and an encrypted per-plugin store are the next milestone. They will use the same permission card, not a hidden switch.</p>
+        </div>
+        <div class="card feature">
+          <h3>What the first SDK does not do</h3>
+          <p style="color:var(--text-2);font-size:14.5px">No native code. No dynamic libraries. No reading files. No opening sockets. No stream key, token or account access. No second process. No video decode inside a plugin.</p>
+          <p style="color:var(--text-3);font-size:13px;margin-top:12px">If you need video, use the built-in background source. If you need a camera effect, use the effect chain. A plugin is a live 2D layer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publish">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Publish</p>
+          <h2>One zip and a registry entry.</h2>
+          <p class="section-lede">Packages are zipped with <code>omb-plugin.json</code> at the root. The catalog entry records the version, the SHA-256 and the permission list.</p>
+        </div>
+        <pre class="code-block"><code># From inside the plugin folder:
+zip -r ../yourname.gift-counter-1.0.0.ombplugin .
+# or on Windows, right-click the folder and Send to &gt; Compressed folder,
+# then rename the .zip to .ombplugin.
+
+# The registry records the package:
+{
+  "id": "yourname.gift-counter",
+  "version": "1.0.0",
+  "url": "packages/yourname.gift-counter-1.0.0.ombplugin",
+  "sha256": "…",
+  "size": 12345,
+  "permissions": { "events": ["gift"], "data": ["goal"] }
+}</code></pre>
+        <p class="section-lede">The dev kit includes a template, a README and the review checklist. Start there, then open the catalog page to see how the wheel is packaged.</p>
+        <div class="cta-row" style="margin-top:20px">
+          <a class="button button-primary" href="plugins/omb-plugin-dev.zip" download>Download the dev kit</a>
+          <a class="button button-ghost" href="plugins/registry.json">Read the registry</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="wheel">
+      <div class="container split">
+        <div class="split-copy">
+          <p class="eyebrow">Worked example</p>
+          <h2>The game wheel.</h2>
+          <p>The wheel is a normal plugin. It reads a list config, picks a winner with <code>omb.random()</code>, turns the wheel so that sector lands under the top pointer, and saves the result in <code>omb.state</code>.</p>
+          <p>The fair part is the order: the winner is chosen first, then the angle is computed. If the animation is interrupted, the result is still the one the random draw picked.</p>
+          <p><a href="plugins.html#catalog">See the catalog entry</a> or open <code>assets/plugins/omblive.game-wheel/main.js</code> in a build of Studio.</p>
+        </div>
+        <div class="card feature">
+          <img src="plugins/icons/omblive.game-wheel.png" width="180" height="180" alt="The game wheel icon" style="border-radius:24px;border:1px solid var(--line);margin-bottom:18px">
+          <h3>What to copy</h3>
+          <p style="color:var(--text-2);font-size:14.5px">The list config, the action that commits state, the chat and gift listeners, and the wedge math. It is all in one file under 500 lines.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/omb-live-128.png" width="30" height="30" alt="">
+          <span class="brand-text"><strong>OMB Studio</strong><small>by OMB.live</small></span>
+        </a>
+        <p>One window for the show and the room.</p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="https://omb.live">OMB.live</a>
+        <a href="index.html#show">The show</a>
+        <a href="index.html#assistant">Assistant</a>
+        <a href="index.html#download">Download</a>
+      </div>
+      <div>
+        <h3>Plugins</h3>
+        <a href="plugins.html">Catalog</a>
+        <a href="plugin-dev.html">Developer page</a>
+        <a href="plugins/omb-plugin-dev.zip">Dev kit</a>
+        <a href="plugins/registry.json">Registry</a>
+      </div>
+      <div>
+        <h3>Room</h3>
+        <a href="https://omb.live">Join OMB.live</a>
+        <a href="https://omb.live">Creator home</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 OMB Live. The OMB Live flame is a trademark.</span>
+      <span class="footer-motto">The wheel art was generated locally and is fictional.</span>
+    </div>
+  </footer>
+</body>
+</html>
