@@ -1,22 +1,22 @@
 {
-  "version": "0.6.0",
-  "note": "Public alpha. Media from a URL and a live text box.",
+  "version": "0.7.0",
+  "note": "Public alpha. A transparent Avatar source and a cursor activity feed for agents.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.6.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/omb-studio-0.6.0-linux-x86_64.AppImage",
-      "sha256": "ff32dec09b4e31cbbd2f4f60d85b356093fab7f5e087f692b26a69cbec0fd4d1",
+      "file": "omb-studio-0.7.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.7.0/omb-studio-0.7.0-linux-x86_64.AppImage",
+      "sha256": "453faa8564fba56d7f40f76ce5da13c01949a78639eefa809e789ff807635460",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.6.0-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.6.0/OMB-Studio-Setup-0.6.0-windows-x86_64.exe",
-      "sha256": "2cbbaa78934c8c96cf1bb176c5a7c0f711dd004b87755b178643d7ae4b0fd734",
+      "file": "OMB-Studio-Setup-0.7.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.7.0/OMB-Studio-Setup-0.7.0-windows-x86_64.exe",
+      "sha256": "84c02f2a64a51b67e63df5ecde931cea08f21f59656bc27efd5c216d1b5c2cd5",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
