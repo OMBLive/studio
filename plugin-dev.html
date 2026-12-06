@@ -141,6 +141,54 @@ omb.on("gift", function (gift) {
       </div>
     </section>
 
+    <section class="section" id="templates">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Scene templates</p>
+          <h2>Ship the layout with the plugin.</h2>
+          <p class="section-lede">A media plugin can carry scene templates. Installing the plugin installs the templates, and New scene offers the complete layout in one click.</p>
+        </div>
+        <pre class="code-block"><code>"templates": [
+  {
+    "id": "vertical",
+    "name": "My Plugin Vertical",
+    "description": "The source and the stage, already placed.",
+    "orientation": "Vertical",
+    "sources": [
+      {
+        "name": "My layer",
+        "kind": "Plugin",
+        "visible": true,
+        "locked": false,
+        "transform": { "x": 0.08, "y": 0.70, "w": 0.84, "h": 0.22 },
+        "config": {
+          "plugin": {
+            "id": "yourname.my-plugin",
+            "values": {},
+            "state": null
+          }
+        }
+      }
+    ]
+  }
+]</code></pre>
+        <div class="grid feature-grid do-grid" style="margin-top:24px">
+          <article class="card feature">
+            <h3>Data only</h3>
+            <p>A template is project data, not code. It adds no permission and cannot touch a file or the network.</p>
+          </article>
+          <article class="card feature">
+            <h3>Owned by the plugin</h3>
+            <p>Every plugin source in a template must use the plugin that ships it. It cannot depend on another package.</p>
+          </article>
+          <article class="card feature">
+            <h3>Installed together</h3>
+            <p>One package install gives the creator the layer and the scene. The full rules are in the plugin development guide.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="api">
       <div class="container">
         <div class="section-head">
