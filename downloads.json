@@ -1,22 +1,22 @@
 {
-  "version": "0.9.0",
-  "note": "Public alpha. Direct messages join the console, and a live can publish one thank-you post after it ends.",
+  "version": "0.10.0",
+  "note": "Public alpha. Live breaks, moderation management and full gift stage animations in the program.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.9.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.9.0/omb-studio-0.9.0-linux-x86_64.AppImage",
-      "sha256": "58cc4bbfb4c2bb78a8a68b128a4ae2f3d9f487844621074b8c17dca60ac75b4e",
+      "file": "omb-studio-0.10.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.10.0/omb-studio-0.10.0-linux-x86_64.AppImage",
+      "sha256": "50752f5733765701179cc57ee8b56a2c71df7d9c56607d92c092c34a0fa747d4",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.9.0-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.9.0/OMB-Studio-Setup-0.9.0-windows-x86_64.exe",
-      "sha256": "d4bfac100d39868d71c97af24a14caa4d4ba9140bb7e9ac1b1990cc8ea2f8306",
+      "file": "OMB-Studio-Setup-0.10.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.10.0/OMB-Studio-Setup-0.10.0-windows-x86_64.exe",
+      "sha256": "73fb393cc0b09f37eae469415bc60d7a5a3ec926b2dc8c142d5b72bbb89eeb62",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
