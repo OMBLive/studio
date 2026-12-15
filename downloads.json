@@ -1,22 +1,22 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "note": "Public alpha. Choose who can watch before you go live: anyone signed in, subscribers only, gift to unlock or invite only.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.11.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.0/omb-studio-0.11.0-linux-x86_64.AppImage",
-      "sha256": "0907603c1131bff4330dd3663024a7fe3a86d4c0800c184401b4221ef5653855",
+      "file": "omb-studio-0.11.1-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.1/omb-studio-0.11.1-linux-x86_64.AppImage",
+      "sha256": "68299b770c610039f63e4569af237d85757b6236ac788901a8f6b03af0406ee2",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.11.0-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.0/OMB-Studio-Setup-0.11.0-windows-x86_64.exe",
-      "sha256": "0f5f4d280263c7d657b6158367465cf081477fc029c1aa0f309e53cd42be74b2",
+      "file": "OMB-Studio-Setup-0.11.1-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.1/OMB-Studio-Setup-0.11.1-windows-x86_64.exe",
+      "sha256": "5d03107131ac495514bbe06c98cbb094b34787f4043332b224920678b1d7d739",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
