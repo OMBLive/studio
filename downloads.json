@@ -1,22 +1,22 @@
 {
-  "version": "0.10.0",
-  "note": "Public alpha. Live breaks, moderation management and full gift stage animations in the program.",
+  "version": "0.11.0",
+  "note": "Public alpha. Choose who can watch before you go live: anyone signed in, subscribers only, gift to unlock or invite only.",
   "platforms": {
     "linux": {
       "ready": true,
       "label": "Linux",
-      "file": "omb-studio-0.10.0-linux-x86_64.AppImage",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.10.0/omb-studio-0.10.0-linux-x86_64.AppImage",
-      "sha256": "50752f5733765701179cc57ee8b56a2c71df7d9c56607d92c092c34a0fa747d4",
+      "file": "omb-studio-0.11.0-linux-x86_64.AppImage",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.0/omb-studio-0.11.0-linux-x86_64.AppImage",
+      "sha256": "0907603c1131bff4330dd3663024a7fe3a86d4c0800c184401b4221ef5653855",
       "detail": "AppImage for x86_64. chmod +x and run.",
       "reason": ""
     },
     "windows": {
       "ready": true,
       "label": "Windows",
-      "file": "OMB-Studio-Setup-0.10.0-windows-x86_64.exe",
-      "url": "https://github.com/OMBLive/studio/releases/download/v0.10.0/OMB-Studio-Setup-0.10.0-windows-x86_64.exe",
-      "sha256": "73fb393cc0b09f37eae469415bc60d7a5a3ec926b2dc8c142d5b72bbb89eeb62",
+      "file": "OMB-Studio-Setup-0.11.0-windows-x86_64.exe",
+      "url": "https://github.com/OMBLive/studio/releases/download/v0.11.0/OMB-Studio-Setup-0.11.0-windows-x86_64.exe",
+      "sha256": "0f5f4d280263c7d657b6158367465cf081477fc029c1aa0f309e53cd42be74b2",
       "detail": "Per-user installer. SmartScreen may warn until Authenticode lands.",
       "reason": ""
     },
